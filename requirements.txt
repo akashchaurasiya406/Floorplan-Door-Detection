@@ -1,0 +1,4 @@
+ultralytics>=8.3
+opencv-python
+gradio>=4.0
+pymupdf
